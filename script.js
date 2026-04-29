@@ -8,13 +8,20 @@ function createGrid(dimension) {
     for (let j = 0; j < dimension; j++) {
       let cellDiv = document.createElement('div');
       cellDiv.classList.add("cell");
+      cellDiv.style.opacity = 0;
       rowDiv.appendChild(cellDiv);
     }
     containerDiv.appendChild(rowDiv);
   }
   containerDiv.addEventListener('mouseover', (event) => {
     target = event.target;
-    target.style.backgroundColor = getRandomColor();
+    if (target.classList.value.includes("cell")) {
+      target.style.backgroundColor = getRandomColor();
+      let opacityValue = parseFloat(target.style.getPropertyValue("opacity"));
+      opacityValue += 0.1;
+      console.log(opacityValue);
+      target.style.opacity = opacityValue;
+    }
   })  
 }
 
