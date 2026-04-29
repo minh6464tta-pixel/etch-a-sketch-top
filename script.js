@@ -14,7 +14,7 @@ function createGrid(dimension) {
   }
   containerDiv.addEventListener('mouseover', (event) => {
     target = event.target;
-    target.classList.add("black");
+    target.style.backgroundColor = getRandomColor();
   })  
 }
 
@@ -30,3 +30,13 @@ button.addEventListener('click', () => {
   }
 })
 // When you hover, add a color class
+
+function getRandomColor() {
+  let letters = "0123456789ABCDEF";
+  let color = "#";
+  for (let i = 0; i < 6; i++) {
+    color += letters[Math.floor(Math.random() * 16)];
+  }
+
+  return color;
+}

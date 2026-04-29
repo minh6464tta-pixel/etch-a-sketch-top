@@ -7,6 +7,8 @@ body {
   flex: 1;
   aspect-ratio: 1/1;  
   border: 2px solid black;
+  transition: background-color 0.5s;
+  /* opacity: 0; */
 }
 
 .row {
@@ -16,13 +18,11 @@ body {
 .container {
   max-width: 90vh;
   margin: auto;
+  border: 2px solid black;
 }
 
 
 
-.black {
-  background-color: black;
-}
 
 button {
   padding: 10px;
