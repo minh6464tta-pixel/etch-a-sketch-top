@@ -1,0 +1,25 @@
+body {
+  text-align: center;
+}
+
+.cell {
+  padding: 1px;
+  flex: 1;
+  aspect-ratio: 1/1;  
+  border: 2px solid black;
+}
+
+.row {
+  display: flex;
+}
+
+.container {
+  max-width: 90vh;
+  margin: auto;
+}
+
+
+
+.black {
+  background-color: black;
+}
