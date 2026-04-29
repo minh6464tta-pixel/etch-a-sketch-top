@@ -23,3 +23,13 @@ body {
 .black {
   background-color: black;
 }
+
+button {
+  padding: 10px;
+  font-size: 14px;
+  margin-bottom: 20px;
+  background-color: white;
+  color: #ff0000;
+  border-radius: 20px;
+  border: 1px solid #ff0000;
+}

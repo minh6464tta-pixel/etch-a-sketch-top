@@ -12,9 +12,6 @@ function createGrid(dimension) {
     }
     containerDiv.appendChild(rowDiv);
   }
-
-  
-
   containerDiv.addEventListener('mouseover', (event) => {
     target = event.target;
     target.classList.add("black");
@@ -23,4 +20,13 @@ function createGrid(dimension) {
 
 createGrid(16);
 
+let button = document.querySelector("button");
+button.addEventListener('click', () => {
+  let dimension = prompt("Please enter a new dimension (no bigger than 100): ");
+  if (dimension && dimension <= 100) {
+    let containerDiv = document.querySelector(".container");
+    containerDiv.innerHTML = "";
+    createGrid(dimension);
+  }
+})
 // When you hover, add a color class
